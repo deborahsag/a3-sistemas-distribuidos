@@ -29,7 +29,7 @@ Para a avaliação, foi implementada uma API com CRUD para Ideias e Projetos. Fo
 * DELETE `/projetos/{projeto_id}`: Remove um projeto do banco de dados.
 
 ## Tecnologias e Pré-requisitos
-* Python 3.8+
+* Python 3.12+
 * FastAPI (Framework web)
 * Uvicorn (Servidor web ASGI)
 * Firebase Firestore (Banco de dados serverless e NoSQL da Google Cloud)
