@@ -67,7 +67,7 @@ Execute o comando:
    flutter run -d web-server --web-port 8080
    ```
    O aplicativo será executado em [http://localhost:8080](http://localhost:8080). Use de preferência o navegador Microsoft Edge para acessá-lo.
-   Se por alguma razão outra porta deva ser usado para a execução, será necessário também alterar a variável de ambiente no arquivo .env.
+   Se por alguma razão outra porta deva ser usada para a execução, será necessário também alterar a variável de ambiente no arquivo .env.
 
 ## Documentação (Swagger UI)
 Para testar as rotas implementadas sem o front-end, acesse **[http://127.0.0.1:8000/docs](http://127.0.0.1:8000/docs)** enquanto o sistema é executado no terminal.
