@@ -10,7 +10,7 @@ O aplicativo **Cápsula** veio como uma proposta para mudar essa dinâmica. O ob
 O diferencial? **Cápsula** irá lembrá-lo de desenvolver as suas ideias nos seus horários livres, basta informar com qual urgência você deseja ser notificado.
 Quando estiver com tempo, revisite a sua ideia e crie um projeto - uma página customizável na qual você poderá guardar listas de afazeres, textos e referências.
 
-## Por que **Cápsula**?
+## Por que **"Cápsula"**?
 Uma vez que você gravou a sua ideia, ela não poderá mais ser editada (apenas os seus atributos como título e frequência de notificação).
 A proposta é que o _app_ sirva como uma cápsula do tempo, para que você lembre das suas ideias exatamente da forma como elas foram concebidas.
 
