@@ -72,3 +72,6 @@ Execute o comando:
 ## Documentação (Swagger UI)
 Para testar as rotas implementadas sem o front-end, acesse **[http://127.0.0.1:8000/docs](http://127.0.0.1:8000/docs)** enquanto o sistema é executado no terminal.
 A biblioteca Pydantic foi implementada de forma que apareça automaticamente, no Swagger, um exemplo de corpo de requisição que seja consistente com os _schemas_ da API.
+
+## Demonstração
+Uma breve demonstração das principais rotas e uma visão geral do funcionamento do front-end está disponível em https://www.youtube.com/watch?v=GRkdZVRIt3c.
